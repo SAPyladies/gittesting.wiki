@@ -1,5 +1,5 @@
 Welcome to the gittesting wiki!
-
+If you want to use SSH follow these instructions: https://help.github.com/articles/generating-ssh-keys/
 ##### Add your code to this repo (for America): 
 
 `git clone https://github.com/SAPyladies/djangotesting.git`
